@@ -8,7 +8,7 @@ Currently broken
 Matt using to test transformer switch from deployments to jobs
 
 # Testing-2
-Ben is using for testing service that allows deleting transforms
+Ben is using for testing new Rucio RSE settings
 
 # Testing-3
 Peter is using for database tests
